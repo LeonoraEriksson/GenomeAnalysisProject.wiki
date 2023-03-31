@@ -90,7 +90,7 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    </td>
   </tr>
   <tr>
-   <td>Map short-reads on assembly: BWA, assembly fasta + rna -> SAM (1h)
+   <td>Map short-reads on assembly
    </td>
    <td>BWA
    </td>
