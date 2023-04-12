@@ -248,13 +248,13 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
   <tr>
    <td>12/4
    </td>
-   <td><strong>Project planning + reads preprocessing</strong>
+   <td><strong>Project planning</strong>
 <p>
 <strong>Genome assembly</strong>
 <p>
 Canu
    </td>
-   <td><strong>5h</strong>
+   <td><strong>2h</strong>
 <p>
 <strong>23 h, (4h active time)</strong>
 <p>
@@ -272,6 +272,8 @@ PILON
 <p>
 QUAST
 <p>
+<strong>RNA reads preprocessing + quality control</strong>
+<p>
 <strong>RNA assembly + mapping</strong>
 <p>
 Trinity
@@ -283,6 +285,8 @@ Trinity
 1h (30 min run time)
 <p>
 45 min(15 min run time)
+<p>
+<strong>3h</strong>
 <p>
 <strong>7h, (1-2h active time)</strong>
 <p>
