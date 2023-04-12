@@ -21,7 +21,7 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    </td>
   </tr>
   <tr>
-   <td colspan="5" ><span style="text-decoration:underline;">Reads preprocessing: trimming + quality check (before and after):</span>
+   <td colspan="5" ><strong>Reads preprocessing: trimming + quality check (before and after):</strong>
    </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    </td>
   </tr>
   <tr>
-   <td colspan="5" ><span style="text-decoration:underline;">Genome assembly of PacBio reads:</span>
+   <td colspan="5" ><strong>Genome assembly of PacBio reads:</strong>
    </td>
   </tr>
   <tr>
@@ -125,7 +125,7 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    </td>
   </tr>
   <tr>
-   <td colspan="5" ><span style="text-decoration:underline;">RNAseq assembly and mapping:</span>
+   <td colspan="5" ><strong>RNAseq assembly and mapping:</strong>
    </td>
   </tr>
   <tr>
@@ -153,7 +153,7 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    </td>
   </tr>
   <tr>
-   <td colspan="5" ><span style="text-decoration:underline;">Annotation:</span>
+   <td colspan="5" ><strong>Annotation:</strong>
    </td>
   </tr>
   <tr>
@@ -193,7 +193,7 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    </td>
   </tr>
   <tr>
-   <td colspan="5" ><span style="text-decoration:underline;">Differential expression analysis:</span>
+   <td colspan="5" ><strong>Differential expression analysis:</strong>
    </td>
   </tr>
   <tr>
@@ -248,15 +248,15 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
   <tr>
    <td>12/4
    </td>
-   <td><span style="text-decoration:underline;">Project planning + reads preprocessing</span>
+   <td><strong>Project planning + reads preprocessing</strong>
 <p>
-<span style="text-decoration:underline;">Genome assembly</span>
+<strong>Genome assembly</strong>
 <p>
 Canu
    </td>
-   <td><span style="text-decoration:underline;">5h</span>
+   <td><strong>5h</strong>
 <p>
-<span style="text-decoration:underline;">23 h, (4h active time)</span>
+<strong>23 h, (4h active time)</strong>
 <p>
 19 h (17h run time)
    </td>
@@ -272,7 +272,7 @@ PILON
 <p>
 QUAST
 <p>
-<span style="text-decoration:underline;">RNA assembly + mapping</span>
+<strong>RNA assembly + mapping</strong>
 <p>
 Trinity
    </td>
@@ -284,13 +284,13 @@ Trinity
 <p>
 45 min(15 min run time)
 <p>
-<span style="text-decoration:underline;">7h, (1-2h active time)</span>
+<strong>7h, (1-2h active time)</strong>
 <p>
 6h (5.5h run time)
    </td>
   </tr>
   <tr>
-   <td>14/4 <strong>Compulsory session</strong>
+   <td><strong>14/4 Compulsory session</strong>
    </td>
    <td>STAR
    </td>
@@ -300,13 +300,13 @@ Trinity
   <tr>
    <td>18/4
    </td>
-   <td><span style="text-decoration:underline;">Annotation</span>
+   <td><strong>Annotation</strong>
 <p>
 RepeatMasker
 <p>
 BRAKER
    </td>
-   <td><span style="text-decoration:underline;">6h</span>
+   <td><strong>6h</strong>
    </td>
   </tr>
   <tr>
@@ -320,13 +320,13 @@ BRAKER
   <tr>
    <td>25/4
    </td>
-   <td><span style="text-decoration:underline;">Differential exp. analysis</span>
+   <td><strong>Differential exp. analysis</strong>
 <p>
 HTSeq
 <p>
 DESeq2
    </td>
-   <td><span style="text-decoration:underline;">4h</span>
+   <td><strong>4h</strong>
    </td>
   </tr>
   <tr>
@@ -338,7 +338,7 @@ DESeq2
    </td>
   </tr>
   <tr>
-   <td>2/5 <strong>Compulsory session</strong>
+   <td><strong>2/5 Compulsory session</strong>
    </td>
    <td>Extra time
    </td>
@@ -348,7 +348,7 @@ DESeq2
   <tr>
    <td>10/5
    </td>
-   <td><span style="text-decoration:underline;">Prepare presentation + finish GitHub page</span>
+   <td><strong>Prepare presentation + finish GitHub page</strong>
    </td>
    <td>
    </td>
