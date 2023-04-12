@@ -444,5 +444,4 @@ Organism: _Durio zibethinus_
 
 
 **Data organization**
-
-I have not had time to plan the data organization yet.
+![image](https://user-images.githubusercontent.com/92433257/231487891-587b6f24-77ee-4372-9164-ce7f67644cd7.png)
