@@ -1,4 +1,3 @@
-
 **Project Plan**
 
 **Aim of project**
@@ -75,18 +74,6 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    <td>fasta
    </td>
    <td>17 h
-   </td>
-  </tr>
-  <tr>
-   <td>Mask repeats for accurate gene prediction
-   </td>
-   <td>RepeatMasker
-   </td>
-   <td>assembly .fasta
-   </td>
-   <td>fasta
-   </td>
-   <td> 
    </td>
   </tr>
   <tr>
@@ -170,6 +157,18 @@ The goal of this project is to create a draft whole-genome assembly of _Durio zi
    </td>
   </tr>
   <tr>
+   <td>Mask repeats for accurate gene prediction
+   </td>
+   <td>RepeatMasker
+   </td>
+   <td>assembly .fasta
+   </td>
+   <td>fasta
+   </td>
+   <td> 
+   </td>
+  </tr>
+  <tr>
    <td>Structural annotation
    </td>
    <td>BRAKER
@@ -235,9 +234,7 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
    </td>
    <td>Activity/Deadline
    </td>
-   <td>Estimated time
-   </td>
-   <td>
+   <td>Estimated total time
    </td>
   </tr>
   <tr>
@@ -245,57 +242,77 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
    </td>
    <td>Project planning
    </td>
-   <td>4
-   </td>
    <td>
    </td>
   </tr>
   <tr>
-   <td>31/3
+   <td>12/4
    </td>
-   <td>
+   <td><span style="text-decoration:underline;">Project planning + reads preprocessing</span>
+<p>
+<span style="text-decoration:underline;">Genome assembly</span>
+<p>
+Canu
    </td>
-   <td>4
-   </td>
-   <td>
+   <td><span style="text-decoration:underline;">5h</span>
+<p>
+<span style="text-decoration:underline;">23 h, (4h active time)</span>
+<p>
+19 h (17h run time)
    </td>
   </tr>
   <tr>
    <td>13/4
    </td>
-   <td>Genome assembly
+   <td>BWA
+<p>
+SAMtools
+<p>
+PILON
+<p>
+QUAST
+<p>
+<span style="text-decoration:underline;">RNA assembly + mapping</span>
+<p>
+Trinity
    </td>
-   <td>4
-   </td>
-   <td>
+   <td>1.5h (1h run time)
+<p>
+30 min
+<p>
+1h (30 min run time)
+<p>
+45 min(15 min run time)
+<p>
+<span style="text-decoration:underline;">7h, (1-2h active time)</span>
+<p>
+6h (5.5h run time)
    </td>
   </tr>
   <tr>
-   <td>14/4
+   <td>14/4 <strong>Compulsory session</strong>
    </td>
-   <td>Compulsory session
+   <td>STAR
    </td>
-   <td>4
-   </td>
-   <td>
+   <td>1h (15 min run time)
    </td>
   </tr>
   <tr>
    <td>18/4
    </td>
-   <td>
+   <td><span style="text-decoration:underline;">Annotation</span>
+<p>
+RepeatMasker
+<p>
+BRAKER
    </td>
-   <td>4
-   </td>
-   <td>
+   <td><span style="text-decoration:underline;">6h</span>
    </td>
   </tr>
   <tr>
    <td>19/4
    </td>
-   <td>
-   </td>
-   <td>4
+   <td>EggNOGmapper
    </td>
    <td>
    </td>
@@ -303,29 +320,27 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
   <tr>
    <td>25/4
    </td>
-   <td>Annotation
+   <td><span style="text-decoration:underline;">Differential exp. analysis</span>
+<p>
+HTSeq
+<p>
+DESeq2
    </td>
-   <td>4
-   </td>
-   <td>
+   <td><span style="text-decoration:underline;">4h</span>
    </td>
   </tr>
   <tr>
    <td>26/4
    </td>
-   <td>
-   </td>
-   <td>4
+   <td>Extra time
    </td>
    <td>
    </td>
   </tr>
   <tr>
-   <td>2/5
+   <td>2/5 <strong>Compulsory session</strong>
    </td>
-   <td>Compulsory session
-   </td>
-   <td>4
+   <td>Extra time
    </td>
    <td>
    </td>
@@ -333,9 +348,7 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
   <tr>
    <td>10/5
    </td>
-   <td>RNA mapping
-   </td>
-   <td>4
+   <td><span style="text-decoration:underline;">Prepare presentation + finish GitHub page</span>
    </td>
    <td>
    </td>
@@ -345,8 +358,6 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
    </td>
    <td>
    </td>
-   <td>4
-   </td>
    <td>
    </td>
   </tr>
@@ -355,8 +366,6 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
    </td>
    <td>
    </td>
-   <td>4
-   </td>
    <td>
    </td>
   </tr>
@@ -364,8 +373,6 @@ Notes: Running Canu and Trinity seem to be the most time consuming steps
    <td>17/5
    </td>
    <td>
-   </td>
-   <td>4
    </td>
    <td>
    </td>
