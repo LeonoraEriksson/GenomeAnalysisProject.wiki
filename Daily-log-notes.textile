@@ -1,0 +1,6 @@
+Up until 20/4:
+-Run FastQ and Trimmomatic on Illumina DNA short-reads.
+-Run Canu on PacBio reads.
+
+20/4:
+-Started a daily log.
