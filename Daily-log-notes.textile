@@ -1,7 +1,8 @@
 Up until 20/4:
--Run FastQ and Trimmomatic on Illumina DNA short-reads.
+-Run FastQC and Trimmomatic on Illumina DNA short-reads.
 -Run Canu on PacBio reads.
 
 20/4:
 -Started a daily log.
 -Run BWA on trimmed Illumina DNA short-reads.
+-Run FastQC on transcript Illumina RNA reads.
