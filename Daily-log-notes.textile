@@ -4,5 +4,6 @@ Up until 20/4:
 
 20/4:
 -Started a daily log.
--Run BWA on trimmed Illumina DNA short-reads.
+-Run BWA on trimmed Illumina DNA short-reads, pipelined it with converting SAM output to BAM and sorting the BAM-file.
 -Run FastQC on transcript Illumina RNA reads.
+-Run Pilon to correct the initial assembly from Canu.
