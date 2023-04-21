@@ -11,3 +11,5 @@ Result: Looking at the results, no adapters were found, and no reads had been di
 Trimmomatic:
 Even though it looked like the reads had already been trimmed, I ran trimmomatic anyway to see if it would improve the quality of the reads.
 
+The same procedure described above for the genomic Illumina short-reads was applied to the untrimmed transcriptomic Illumina reads. I only changed the input files for the same sbatch script I had already made for FastQC and Trimmomatic.
+
