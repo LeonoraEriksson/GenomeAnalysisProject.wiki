@@ -11,6 +11,7 @@ Up until 20/4:
 24/4:
 -Still trying to run Pilon.
 -Run Trimmomatic on untrimmed Illumina transcriptomic reads.
+-Run FastQC on trimmed Illumina transcriptomic reads. (Only the reads I ran Trimmomatic on myself, not the already trimmed ones.)
 
 27/4:
 -Still trying to run Pilon.
