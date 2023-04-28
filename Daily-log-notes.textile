@@ -20,3 +20,4 @@ Up until 20/4:
 28/4:
 -Running Pilon is finished.
 -Run QUAST on corrected genome assembly from Pilon.
+-Run STAR, mapping RNA transcripts to the corrected assembly.
