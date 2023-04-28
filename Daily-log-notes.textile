@@ -10,4 +10,12 @@ Up until 20/4:
 
 24/4:
 -Still trying to run Pilon.
--Run Trimmomatic on Illumina transcriptomic reads.
+-Run Trimmomatic on untrimmed Illumina transcriptomic reads.
+
+27/4:
+-Still trying to run Pilon.
+-Run QUAST on intitial genome assembly.
+
+28/4:
+-Running Pilon is finished.
+-Run QUAST on corrected genome assembly from Pilon.
