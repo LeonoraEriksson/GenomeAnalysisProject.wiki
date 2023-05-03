@@ -21,4 +21,10 @@ Up until 20/4:
 -Running Pilon is finished.
 -Run QUAST on corrected genome assembly from Pilon.
 -Run STAR, mapping RNA transcripts to the corrected assembly.
--Run RepeatMasker online.
+
+02/5:
+-Run RepeatMasker on the corrected assembly
+-Started trying to run BRAKER
+
+03/5:
+-
