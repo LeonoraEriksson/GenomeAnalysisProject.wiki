@@ -1,8 +1,8 @@
 Structural annotation:
 To set up the environment for running BRAKER
-module load bioinfo-tools
+_module load bioinfo-tools
 module load augustus/3.2.3_Perl5.24.1
-module load GeneMark/4.33-es_Perl5.24.1
+module load GeneMark/4.33-es_Perl5.24.1_
 
 (whilst in the working directory "structural_annotation" for BRAKER, copied the configuration file for AUGUSTUS)
 source $AUGUSTUS_CONFIG_COPY
