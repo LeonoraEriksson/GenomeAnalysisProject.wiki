@@ -2,7 +2,7 @@
 
 **Aim of project**
 
-The goal of this project is to create a draft whole-genome assembly of _Durio zibethinus_ (Durian fruit). I also aim to do a differential expression analysis, comparing different cultivars and tissue types of Durian, to identify which genes are involved in different processes within the fruit.
+The goal of this project is to create a draft assembly of scaffold 10 of _Durio zibethinus_ (Durian fruit). I also aim to do a differential expression analysis, comparing different tissue types of Durian, to identify which genes are involved in different processes within the fruit.
 
 **Plan for analysis**
 
