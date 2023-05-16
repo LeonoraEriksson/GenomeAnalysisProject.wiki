@@ -1,3 +1,5 @@
+(I started this daily log with the intentions to keep it updated, but I unfortunately forgot about it pretty shortly after it was created.)
+
 Up until 20/4:
 -Run FastQC and Trimmomatic on Illumina DNA short-reads.
 -Run Canu on PacBio reads.
