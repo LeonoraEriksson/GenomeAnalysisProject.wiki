@@ -125,19 +125,7 @@ The goal of this project is to create a draft assembly of scaffold 10 of _Durio 
    </td>
   </tr>
   <tr>
-   <td colspan="5" ><strong>RNAseq assembly and mapping:</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>RNA assembly
-   </td>
-   <td>Trinity
-   </td>
-   <td>fastq
-   </td>
-   <td>fasta
-   </td>
-   <td>5,5 h
+   <td colspan="5" ><strong>RNAseq mapping:</strong>
    </td>
   </tr>
   <tr>
@@ -431,15 +419,6 @@ Organism: _Durio zibethinus_
    </td>
   </tr>
   <tr>
-   <td>RNA-seq
-   </td>
-   <td>Monothong, Puang Manee
-   </td>
-   <td>Aril
-   </td>
-   <td>Illumina HiSeq 2500
-   </td>
-  </tr>
 </table>
 
 
